@@ -1,3 +1,4 @@
+![Montanhas ao amanhecer](./serras.png)
 # Gabriel Alves Pires
 
 Curso Análise e Desenvolvimento de Sistemas na PUC Minas e tenho experiência em suporte técnico. Do suporte, trouxe para o desenvolvimento o hábito de reproduzir falhas, testar soluções e documentar o que funcionou.
